@@ -1,0 +1,103 @@
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+.montserrat400 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: italic;
+
+  font-style: normal;
+}
+
+body { margin:0;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.main-section{ padding: 20px;
+
+}
+
+.image-container{ width: 500px;
+     background-image: url(//casertace.net/wp-content/uploads/2019/06/dune-mondragone-768x423.jpg);
+     background-position: center;
+     background-size: center;
+}
+
+h1 {
+  font-family: "Prata", serif;
+  font-weight: 400px;
+  font-style: normal;
+  font-size: 64px;
+  margin-bottom: 0px;
+}
+h3 {
+  font-family: "Prata", serif;
+  font-weight: 400px;
+  font-style: normal;
+  font-size: 24px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+p a {
+  font-weight: 600;
+  font-style: italic;
+}
+ul {
+  padding: o;
+  list-style: none;
+}
+ul li a {
+  padding-bottom: 6px;
+  padding-top: 6px;
+  padding-left: 22px;
+  border-bottom: 1px;
+  border-color: #dfdfdf;
+  color: rgb(100, 99, 99);
+}
+h6 {
+  padding: 22px;
+  margin-bottom: 0px;
+  margin-top: 56px;
+  
+}
+footer {
+  background-color: black;
+
+  text-align: center;
+  padding: 16px;
+}
+footer a {
+  color: white;
+}
+#fotocata{width: 500
+}
+
+#Fuertebanner{
+    background: linear-gradient(to right,red,green);
+}
+#Mondragonebaybanner{
+    background:linear-gradient(to right,blue,green);
+}
+#Madridbanner{background: linear-gradient(to right,violet,yellow);
+}
+#Napolibanner{background: linear-gradient(to right,orange,purple);
+}
+#Lanzarotebanner{background: linear-gradient(to right,green,purple)
+}
+#Catanzarobanner{
+    background: linear-gradient(to right,pink,purple);
+}
